@@ -3,6 +3,10 @@ name: Generate Snake
 permissions:
   contents: write
 
+concurrency:
+  group: deploy-output-branch
+  cancel-in-progress: false
+
 on:
   schedule:
     - cron: "0 */6 * * *"
@@ -27,10 +31,31 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Deploy to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Checkout output branch
+        uses: actions/checkout@v4
+        continue-on-error: true
         with:
-          target_branch: output
-          build_dir: dist
+          ref: output
+          path: _output
+
+      - name: Publish snake SVGs to output branch (preserving existing assets)
+        shell: bash
+        run: |
+          if [ ! -d "_output/.git" ]; then
+            git init _output
+            git -C _output remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C _output checkout --orphan output
+          fi
+          cp -f dist/*.svg _output/
+          cd _output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
+          if git diff --staged --quiet; then
+            echo "No changes to snake SVGs."
+          else
+            git commit -m "chore: update contribution snake SVGs"
+            git push origin HEAD:output
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

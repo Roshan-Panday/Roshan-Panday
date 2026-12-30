@@ -1,0 +1,69 @@
+name: Generate Profile Metrics
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-output-branch
+  cancel-in-progress: false
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - ".github/scripts/generate_metrics.py"
+      - ".github/workflows/profile-metrics.yml"
+      - "README.md"
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate profile metric SVGs
+        run: python .github/scripts/generate_metrics.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Roshan-Panday
+
+      - name: Checkout output branch
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: output
+          path: _output
+
+      - name: Publish metrics SVGs to output branch (preserving existing assets)
+        shell: bash
+        run: |
+          if [ ! -d "_output/.git" ]; then
+            git init _output
+            git -C _output remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C _output checkout --orphan output
+          fi
+          cp -f dist/*.svg _output/
+          cd _output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-stats.svg top-languages.svg activity-graph.svg featured-repos.svg
+          if git diff --staged --quiet; then
+            echo "No changes to profile metrics SVGs."
+          else
+            git commit -m "chore: update profile metrics SVGs"
+            git push origin HEAD:output
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

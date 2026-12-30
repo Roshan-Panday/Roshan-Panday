@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Roshan Panday (Panday Ji) — Retro-Futuristic CRT Profile Header">
+  <defs>
+    <linearGradient id="crtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="55%" stop-color="#080F1E" />
+      <stop offset="100%" stop-color="#0D1426" />
+    </linearGradient>
+
+    <linearGradient id="crtBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#40C1C8" />
+      <stop offset="50%" stop-color="#9569EE" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+
+    <linearGradient id="crtTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF9FB" />
+      <stop offset="55%" stop-color="#40C1C8" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+
+    <linearGradient id="crtWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#40C1C8" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#9569EE" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.28" />
+    </linearGradient>
+
+    <linearGradient id="crtWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#40C1C8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#9569EE" stop-opacity="0.14" />
+    </linearGradient>
+
+    <pattern id="crtGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="4" height="1.5" fill="#000000" fill-opacity="0.22" />
+    </pattern>
+
+    <clipPath id="crtClip">
+      <rect x="2" y="2" width="1196" height="316" rx="14" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .role {
+        opacity: 0;
+        animation: crtCycle 16s steps(1, end) infinite;
+      }
+      .role-1 { animation-delay: 0s; }
+      .role-2 { animation-delay: 4s; }
+      .role-3 { animation-delay: 8s; }
+      .role-4 { animation-delay: 12s; }
+
+      @keyframes crtCycle {
+        0%   { opacity: 1; }
+        25%  { opacity: 0; }
+        100% { opacity: 0; }
+      }
+
+      .blink {
+        animation: cursorBlink 1.05s steps(2, start) infinite;
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      .phosphor-pulse {
+        animation: phosphor 2.2s ease-in-out infinite;
+      }
+      @keyframes phosphor {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#crtClip)">
+    <!-- Deep CRT Obsidian Canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#crtBg)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#crtGrid)" />
+
+    <!-- Top BIOS / Arcade Telemetry Bar -->
+    <rect x="0" y="0" width="1200" height="34" fill="#091020" />
+    <line x1="0" y1="34" x2="1200" y2="34" stroke="#1E293B" stroke-width="1.2" />
+    <circle cx="24" cy="17" r="4" fill="#34D399" class="phosphor-pulse" />
+    <text x="38" y="21" class="mono" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="1.2">PLAYER READY</text>
+    <text x="155" y="21" class="mono" font-size="11" fill="#64748B">// SYS://ROSHAN_PANDAY.ROM · DELHI NCR, IN</text>
+    <text x="1174" y="21" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FBBF24" letter-spacing="1">SLOT_01 [MCA · BCA · LL.B.]</text>
+
+    <!-- Crisp Retro Corner Brackets -->
+    <path d="M 22 66 V 48 H 42" fill="none" stroke="#40C1C8" stroke-width="2" />
+    <path d="M 1158 48 H 1178 V 66" fill="none" stroke="#F59E0B" stroke-width="2" />
+    <path d="M 22 254 V 272 H 42" fill="none" stroke="#9569EE" stroke-width="2" />
+    <path d="M 1158 272 H 1178 V 254" fill="none" stroke="#40C1C8" stroke-width="2" />
+
+    <!-- Main Bold Display Header -->
+    <text x="48" y="114" class="mono" font-size="52" font-weight="800" fill="url(#crtTitle)" letter-spacing="2">ROSHAN PANDAY</text>
+
+    <!-- Retro Cartridge Tag -->
+    <rect x="524" y="76" width="152" height="32" rx="4" fill="#0D1426" stroke="#F59E0B" stroke-width="1.5" />
+    <text x="600" y="97" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#FBBF24" letter-spacing="1.4">[ PANDAY JI ]</text>
+
+    <!-- Bold Sub-Tagline -->
+    <text x="50" y="148" class="mono" font-size="14" font-weight="700" fill="#CBD5E1" letter-spacing="0.4">
+      WEB &amp; AI DEV  <tspan fill="#40C1C8">|</tspan>  OPEN-SOURCE BUILDER  <tspan fill="#9569EE">|</tspan>  GAMING CREATOR  <tspan fill="#F59E0B">|</tspan>  LAW STUDENT
+    </text>
+
+    <!-- CRT Terminal Prompt Box -->
+    <rect x="48" y="170" width="706" height="52" rx="6" fill="#060A15" stroke="#1E293B" stroke-width="1.4" />
+    <rect x="48" y="170" width="4" height="52" fill="#40C1C8" />
+    <text x="66" y="191" class="mono" font-size="10.5" font-weight="700" fill="#64748B" letter-spacing="1">BOOTING PROFILE // ACTIVE THREAD</text>
+    <text x="66" y="211" class="mono" font-size="13.5" font-weight="700" fill="#34D399">C:\PANDAY_JI&gt;</text>
+
+    <g class="role role-1">
+      <text x="180" y="211" class="mono" font-size="13.5" fill="#EEF9FB">SHIPPING <tspan fill="#40C1C8" font-weight="700">PulseYT Music</tspan> — Electron + React + TS <tspan fill="#FBBF24" class="blink">█</tspan></text>
+    </g>
+    <g class="role role-2">
+      <text x="180" y="211" class="mono" font-size="13.5" fill="#EEF9FB">RUNNING <tspan fill="#9569EE" font-weight="700">Project ROSA</tspan> — Local LLM · ComfyUI · RVC <tspan fill="#FBBF24" class="blink">█</tspan></text>
+    </g>
+    <g class="role role-3">
+      <text x="180" y="211" class="mono" font-size="13.5" fill="#EEF9FB">CREATING <tspan fill="#FBBF24" font-weight="700">TIG ML</tspan> — HoK India Mod · YT @tigml <tspan fill="#34D399" class="blink">█</tspan></text>
+    </g>
+    <g class="role role-4">
+      <text x="180" y="211" class="mono" font-size="13.5" fill="#EEF9FB">STUDYING <tspan fill="#40C1C8" font-weight="700">1st-Sem LL.B. (Hons.)</tspan> — Tech × Law <tspan fill="#FBBF24" class="blink">█</tspan></text>
+    </g>
+
+    <!-- Right-Side Arcade HUD Cartridge Box -->
+    <rect x="786" y="54" width="366" height="176" rx="8" fill="#091020" stroke="#40C1C8" stroke-opacity="0.45" stroke-width="1.3" />
+    <rect x="786" y="54" width="366" height="26" rx="8" fill="#0D172E" />
+    <text x="802" y="71" class="mono" font-size="11" font-weight="700" fill="#40C1C8" letter-spacing="1">ARCADE_HUD.SYS</text>
+    <text x="1136" y="71" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#34D399">● 60 FPS</text>
+
+    <text x="804" y="104" class="mono" font-size="12" fill="#9569EE">CLASS   <tspan fill="#64748B">:</tspan> <tspan fill="#EEF9FB" font-weight="700">Web &amp; AI Builder</tspan></text>
+    <text x="804" y="126" class="mono" font-size="12" fill="#9569EE">DEGREES <tspan fill="#64748B">:</tspan> <tspan fill="#40C1C8">MCA · BCA · LL.B. (1st)</tspan></text>
+    <text x="804" y="148" class="mono" font-size="12" fill="#9569EE">MAINS   <tspan fill="#64748B">:</tspan> <tspan fill="#FBBF24">Tigreal | PandayJi</tspan></text>
+    <text x="804" y="170" class="mono" font-size="12" fill="#9569EE">MOD_ID  <tspan fill="#64748B">:</tspan> <tspan fill="#CBD5E1">HoK India (TIG ML)</tspan></text>
+    <text x="804" y="192" class="mono" font-size="12" fill="#9569EE">QUEST   <tspan fill="#64748B">:</tspan> <tspan fill="#34D399">Ship fast, build private AI</tspan></text>
+    <text x="804" y="214" class="mono" font-size="11" fill="#64748B">----------------------------------------</text>
+
+    <!-- Animated Bottom Phosphor Waves -->
+    <path fill="url(#crtWave2)">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="
+          M 0 282 Q 240 250 520 278 T 980 270 T 1200 284 L 1200 320 L 0 320 Z;
+          M 0 270 Q 260 296 540 264 T 1000 286 T 1200 270 L 1200 320 L 0 320 Z;
+          M 0 282 Q 240 250 520 278 T 980 270 T 1200 284 L 1200 320 L 0 320 Z
+        " />
+    </path>
+    <path fill="url(#crtWave1)">
+      <animate attributeName="d" dur="9.5s" repeatCount="indefinite"
+        values="
+          M 0 292 Q 300 262 600 290 T 1200 278 L 1200 320 L 0 320 Z;
+          M 0 282 Q 300 306 600 274 T 1200 294 L 1200 320 L 0 320 Z;
+          M 0 292 Q 300 262 600 290 T 1200 278 L 1200 320 L 0 320 Z
+        " />
+    </path>
+
+    <!-- Subtle CRT Scanline Overlay -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#scanlines)" />
+  </g>
+
+  <!-- Outer Glowing CRT Bezel -->
+  <rect x="2" y="2" width="1196" height="316" rx="14" fill="none" stroke="url(#crtBorder)" stroke-width="1.8" />
+</svg>
