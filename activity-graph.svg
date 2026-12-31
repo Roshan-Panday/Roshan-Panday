@@ -36,7 +36,7 @@
     <circle cx="26" cy="22" r="3.5" fill="#34D399"/>
     <text x="38" y="26" class="mono" font-size="13" font-weight="700" fill="#EEF9FB" letter-spacing="0.8">[03] PULSE_30D.CRT</text>
     <text x="974" y="26" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">
-      30D: <tspan fill="#40C1C8" font-weight="700">19</tspan>  ·  PEAK: <tspan fill="#FBBF24" font-weight="700">14</tspan> (12-31)  ·  UTC 2026-12-31 17:56
+      30D: <tspan fill="#40C1C8" font-weight="700">19</tspan>  ·  PEAK: <tspan fill="#FBBF24" font-weight="700">14</tspan> (12-31)  ·  UTC 2026-12-31 17:57
     </text>
     <line x1="0" y1="42" x2="1000" y2="42" stroke="#1E293B" stroke-width="1"/>
 
