@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" width="100%" role="img" aria-label="PulseYT Music Visual Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 120" width="100%" role="img" aria-label="PulseYT Music Visual Banner">
   <defs>
     <linearGradient id="ytBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B16" />
-      <stop offset="100%" stop-color="#191030" />
+      <stop offset="100%" stop-color="#1D1036" />
     </linearGradient>
     <linearGradient id="ytStroke" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F43F5E" />
@@ -21,6 +21,7 @@
     </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; }
       .eq1 { animation: e1 1.0s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
       .eq2 { animation: e2 0.8s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
       .eq3 { animation: e3 1.2s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
@@ -29,18 +30,21 @@
       @keyframes e3 { 0%, 100% { transform: scaleY(0.6); } 50% { transform: scaleY(1); } }
     </style>
   </defs>
-  <rect x="1.5" y="1.5" width="457" height="113" rx="12" fill="url(#ytBg)" stroke="url(#ytStroke)" stroke-width="1.6" />
-  <rect x="18" y="23" width="70" height="70" rx="14" fill="url(#ytArt)" />
-  <circle cx="53" cy="58" r="18" fill="#090D1A" fill-opacity="0.52" />
-  <polygon points="47,48 47,68 64,58" fill="#FFFFFF" />
-  <text x="104" y="56" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">PulseYT Music</text>
-  <text x="104" y="82" class="sans" font-size="16" font-weight="600" fill="#FDA4AF">YouTube Music Desktop · v1.0</text>
+  <rect x="1.5" y="1.5" width="837" height="117" rx="14" fill="url(#ytBg)" stroke="url(#ytStroke)" stroke-width="1.8" />
+  <rect x="20" y="22" width="76" height="76" rx="16" fill="url(#ytArt)" />
+  <circle cx="58" cy="60" r="20" fill="#090D1A" fill-opacity="0.52" />
+  <polygon points="52,49 52,71 71,60" fill="#FFFFFF" />
+  <text x="116" y="56" class="sans" font-size="34" font-weight="900" fill="#F8FAFC">PulseYT Music</text>
+  <text x="116" y="86" class="sans" font-size="18.5" font-weight="600" fill="#FDA4AF">Zero-Bloat Windows YouTube Music Client · v1.0.0</text>
   <g fill="url(#eqB)">
-    <rect x="358" y="34" width="9" height="48" rx="3" class="eq1" />
-    <rect x="373" y="34" width="9" height="48" rx="3" class="eq2" />
-    <rect x="388" y="34" width="9" height="48" rx="3" class="eq3" />
-    <rect x="403" y="34" width="9" height="48" rx="3" class="eq2" />
-    <rect x="418" y="34" width="9" height="48" rx="3" class="eq1" />
-    <rect x="433" y="34" width="9" height="48" rx="3" class="eq3" />
+    <rect x="656" y="30" width="11" height="60" rx="3.5" class="eq1" />
+    <rect x="674" y="30" width="11" height="60" rx="3.5" class="eq2" />
+    <rect x="692" y="30" width="11" height="60" rx="3.5" class="eq3" />
+    <rect x="710" y="30" width="11" height="60" rx="3.5" class="eq2" />
+    <rect x="728" y="30" width="11" height="60" rx="3.5" class="eq1" />
+    <rect x="746" y="30" width="11" height="60" rx="3.5" class="eq3" />
+    <rect x="764" y="30" width="11" height="60" rx="3.5" class="eq2" />
+    <rect x="782" y="30" width="11" height="60" rx="3.5" class="eq1" />
+    <rect x="800" y="30" width="11" height="60" rx="3.5" class="eq3" />
   </g>
 </svg>

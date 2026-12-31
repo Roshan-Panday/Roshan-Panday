@@ -281,8 +281,8 @@ def render_stats_svg(data: dict[str, Any], updated: str) -> str:
         cards_svg.append(
             f'<rect x="{x}" y="{y}" width="152" height="32" rx="5" fill="#070D1B" stroke="#1E293B" stroke-width="1"/>'
             f'<rect x="{x}" y="{y + 6}" width="3" height="20" rx="1.5" fill="{accent}"/>'
-            f'<text x="{x + 12}" y="{y + 20}" class="mono" font-size="10.5" fill="#94A3B8">{html.escape(label)}</text>'
-            f'<text x="{x + 142}" y="{y + 20.5}" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#EEF9FB">{html.escape(val)}</text>'
+            f'<text x="{x + 11}" y="{y + 20.5}" class="mono" font-size="11.5" fill="#CBD5E1">{html.escape(label)}</text>'
+            f'<text x="{x + 144}" y="{y + 21}" text-anchor="end" class="mono" font-size="13.5" font-weight="800" fill="#EEF9FB">{html.escape(val)}</text>'
         )
 
     curr_s = data["curr_streak"]
@@ -363,8 +363,8 @@ def render_languages_svg(data: dict[str, Any]) -> str:
         disp_name = LANG_DISPLAY.get(name, name)
         legend_items.append(
             f'<circle cx="{lx + 6}" cy="{ly - 4}" r="4.5" fill="{html.escape(color)}"/>'
-            f'<text x="{lx + 18}" y="{ly}" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1">{html.escape(truncate(disp_name, 16))}</text>'
-            f'<text x="{lx + 214}" y="{ly}" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#EEF9FB">{pct:.1f}%</text>'
+            f'<text x="{lx + 18}" y="{ly}" class="mono" font-size="12.5" font-weight="700" fill="#E2E8F0">{html.escape(truncate(disp_name, 14))}</text>'
+            f'<text x="{lx + 216}" y="{ly}" text-anchor="end" class="mono" font-size="12.5" font-weight="800" fill="#EEF9FB">{pct:.1f}%</text>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="100%" role="img" aria-label="Top Languages for {html.escape(USERNAME)}">
@@ -503,8 +503,8 @@ def render_activity_svg(data: dict[str, Any], updated: str) -> str:
     <rect x="0" y="0" width="1000" height="220" fill="url(#acBg)"/>
     <rect x="0" y="0" width="1000" height="42" fill="#091020"/>
     <circle cx="26" cy="22" r="3.5" fill="#34D399"/>
-    <text x="38" y="26" class="mono" font-size="13" font-weight="700" fill="#EEF9FB" letter-spacing="0.8">[03] PULSE_30D.CRT</text>
-    <text x="974" y="26" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">
+    <text x="38" y="26" class="sans" font-size="14" font-weight="800" fill="#EEF9FB" letter-spacing="0.5">30-DAY ACTIVITY PULSE</text>
+    <text x="974" y="26" text-anchor="end" class="mono" font-size="12.5" fill="#CBD5E1">
       30D: <tspan fill="#40C1C8" font-weight="700">{total_30}</tspan>  ·  PEAK: <tspan fill="#FBBF24" font-weight="700">{peak_c}</tspan> ({html.escape(peak_date[5:] or "n/a")})  ·  UTC {html.escape(updated)}
     </text>
     <line x1="0" y1="42" x2="1000" y2="42" stroke="#1E293B" stroke-width="1"/>
@@ -539,10 +539,8 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
     cards = []
     accents = ["#40C1C8", "#9569EE", "#F59E0B", "#34D399"]
     for idx, r in enumerate(chosen[:4]):
-        col = idx % 2
-        row = idx // 2
-        x = 24 + col * 484
-        y = 56 + row * 82
+        x = 22
+        y = 56 + idx * 66
         accent = accents[idx % len(accents)]
         name = r["name"]
         raw_desc = (r.get("description") or "").strip()
@@ -554,16 +552,16 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
         forks = r.get("forkCount", 0)
 
         cards.append(
-            f'<rect x="{x}" y="{y}" width="468" height="70" rx="7" fill="#070D1B" stroke="#1E293B" stroke-width="1.1"/>'
-            f'<rect x="{x}" y="{y + 10}" width="3.5" height="50" rx="1.8" fill="{accent}"/>'
-            f'<text x="{x + 16}" y="{y + 24}" class="mono" font-size="12.5" font-weight="700" fill="#EEF9FB">ROM_0{idx + 1} // {html.escape(truncate(name, 18))}</text>'
-            f'<circle cx="{x + 286}" cy="{y + 20}" r="4" fill="{html.escape(lang_col)}"/>'
-            f'<text x="{x + 296}" y="{y + 24}" class="mono" font-size="10.5" fill="#CBD5E1">{html.escape(truncate(lang_name, 11))}</text>'
-            f'<text x="{x + 454}" y="{y + 24}" text-anchor="end" class="mono" font-size="10.5" fill="#FBBF24">★ {stars} · ⑂ {forks}</text>'
-            f'<text x="{x + 16}" y="{y + 49}" class="sans" font-size="11.5" fill="#94A3B8">{html.escape(truncate(desc, 64))}</text>'
+            f'<rect x="{x}" y="{y}" width="756" height="56" rx="8" fill="#070D1B" stroke="#1E293B" stroke-width="1.2"/>'
+            f'<rect x="{x}" y="{y + 8}" width="4" height="40" rx="2" fill="{accent}"/>'
+            f'<text x="{x + 18}" y="{y + 24}" class="sans" font-size="16" font-weight="800" fill="#EEF9FB">{html.escape(truncate(name, 26))}</text>'
+            f'<circle cx="{x + 510}" cy="{y + 19}" r="4.5" fill="{html.escape(lang_col)}"/>'
+            f'<text x="{x + 522}" y="{y + 24}" class="mono" font-size="13" font-weight="700" fill="#E2E8F0">{html.escape(truncate(lang_name, 13))}</text>'
+            f'<text x="{x + 738}" y="{y + 24}" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#FBBF24">★ {stars} · ⑂ {forks}</text>'
+            f'<text x="{x + 18}" y="{y + 44}" class="sans" font-size="13.5" fill="#CBD5E1">{html.escape(truncate(desc, 86))}</text>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 226" width="100%" role="img" aria-label="Featured Repositories for {html.escape(USERNAME)}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 326" width="100%" role="img" aria-label="Featured Repositories for {html.escape(USERNAME)}">
   <defs>
     <linearGradient id="frBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050811"/>
@@ -578,7 +576,7 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
       <rect x="0" y="0" width="4" height="1.5" fill="#000000" fill-opacity="0.18"/>
     </pattern>
     <clipPath id="frClip">
-      <rect x="1.5" y="1.5" width="997" height="223" rx="12"/>
+      <rect x="1.5" y="1.5" width="797" height="323" rx="12"/>
     </clipPath>
     <style>
       .sans {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }}
@@ -587,17 +585,17 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
   </defs>
 
   <g clip-path="url(#frClip)">
-    <rect x="0" y="0" width="1000" height="226" fill="url(#frBg)"/>
-    <rect x="0" y="0" width="1000" height="42" fill="#091020"/>
-    <circle cx="24" cy="22" r="3.5" fill="#FBBF24"/>
-    <text x="36" y="26" class="sans" font-size="14" font-weight="800" fill="#EEF9FB" letter-spacing="0.5">LIVE REPOSITORIES</text>
-    <text x="976" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#40C1C8">github.com/{html.escape(USERNAME)}</text>
-    <line x1="0" y1="42" x2="1000" y2="42" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="0" width="800" height="326" fill="url(#frBg)"/>
+    <rect x="0" y="0" width="800" height="44" fill="#091020"/>
+    <circle cx="24" cy="22" r="4" fill="#FBBF24"/>
+    <text x="38" y="27" class="sans" font-size="15.5" font-weight="800" fill="#EEF9FB" letter-spacing="0.5">LIVE REPOSITORIES</text>
+    <text x="776" y="27" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#40C1C8">github.com/{html.escape(USERNAME)}</text>
+    <line x1="0" y1="44" x2="800" y2="44" stroke="#1E293B" stroke-width="1"/>
 
     {"".join(cards)}
-    <rect x="0" y="0" width="1000" height="226" fill="url(#frScan)"/>
+    <rect x="0" y="0" width="800" height="326" fill="url(#frScan)"/>
   </g>
-  <rect x="1.5" y="1.5" width="997" height="223" rx="12" fill="none" stroke="url(#frBorder)" stroke-opacity="0.7" stroke-width="1.4"/>
+  <rect x="1.5" y="1.5" width="797" height="323" rx="12" fill="none" stroke="url(#frBorder)" stroke-opacity="0.7" stroke-width="1.4"/>
 </svg>
 """
 
