@@ -22,23 +22,58 @@
 ## 🧑‍💻 About Me, Credentials & Creator Hub
 <img src="./assets/neon-divider.svg" width="100%" alt="" />
 
-> **Web, Desktop & Local AI Builder · Gaming Creator (`TIG ML`) · 1st-Sem LL.B. (Hons.) Student**  
-> Building fast offline-first Windows desktop software, local AI workflows, and client web platforms from **Delhi NCR, India**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Role-Desktop_%26_AI_Builder-0EA5E9?style=for-the-badge&labelColor=0D1426" alt="Builder" />
+  <img src="https://img.shields.io/badge/Degrees-LL.B._·_MCA_·_BCA-8B5CF6?style=for-the-badge&labelColor=0D1426" alt="Degrees" />
+  <img src="https://img.shields.io/badge/Local_Rig-RTX_3070_Ti-10B981?style=for-the-badge&labelColor=0D1426" alt="RTX 3070 Ti" />
+  <img src="https://img.shields.io/badge/Creator-TIG_ML_(HoK_Mod)-F59E0B?style=for-the-badge&labelColor=0D1426" alt="TIG ML" />
+</p>
 
-### 🎓 Education, Certifications & Experience
-- **Degrees:** **1st-Sem LL.B. (Hons.)** *(Current)* · **MCA** *(First Division)* · **BCA** *(First Division)*
-- **Cisco Networking Academy:** CCNA (Introduction to Networks) · Cybersecurity Essentials · Python (PCAP) · Computer Hardware
-- **Workstation:** NVIDIA **RTX 3070 Ti** running local LLMs, ComfyUI, RVC & OBS NVENC
-- **Jan 2024 – Present:** Independent Web & AI Builder (*Ignite Node*)
-- **Mar – Apr 2023:** Technical Support Assistant — *MSB E-Trade Securities Ltd.*
-- **Aug 2021 – Dec 2022:** Website & Office Coordinator — *Labour Party of India*
-- **Jan 2020 – Mar 2021:** Executive Office Assistant — *Shanti Samaj Sevi Samiti*
+<table>
+  <tr>
+    <td width="100%">
+      <img src="./assets/banner-edu.svg" width="100%" alt="Education, Certifications and Experience" />
+      <p>
+        <img src="https://img.shields.io/badge/CURRENT-1st--Sem_LL.B._(Hons.)-2563EB?style=flat-square&labelColor=0D1426" alt="LLB Hons" />
+        <img src="https://img.shields.io/badge/FIRST_DIV-MCA_%26_BCA-0D9488?style=flat-square&labelColor=0D1426" alt="MCA BCA" />
+        <img src="https://img.shields.io/badge/CISCO-CCNA_·_Cybersec_·_Python_PCAP-7C3AED?style=flat-square&labelColor=0D1426" alt="Cisco Certs" />
+        <img src="https://img.shields.io/badge/WORKSTATION-NVIDIA_RTX_3070_Ti-059669?style=flat-square&labelColor=0D1426" alt="Workstation" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/2024–Present-0EA5E9?style=flat-square" alt="2024-Present" /> &nbsp;<b>Independent Web &amp; AI Builder</b> — <i>Ignite Node</i> (Desktop apps, local AI &amp; client web systems)<br />
+        <img src="https://img.shields.io/badge/Mar–Apr_2023-8B5CF6?style=flat-square" alt="2023" /> &nbsp;<b>Technical Support Assistant</b> — <i>MSB E-Trade Securities Ltd.</i> (Software support &amp; accounts)<br />
+        <img src="https://img.shields.io/badge/2021–2022-475569?style=flat-square" alt="2021-2022" /> &nbsp;<b>Website &amp; Office Coordinator</b> — <i>Labour Party of India</i> (Web admin, SQL records &amp; comms)<br />
+        <img src="https://img.shields.io/badge/2020–2021-475569?style=flat-square" alt="2020-2021" /> &nbsp;<b>Executive Office Assistant</b> — <i>Shanti Samaj Sevi Samiti</i> (Operations &amp; reporting)
+      </p>
+    </td>
+  </tr>
+</table>
 
-### 🎮 Gaming, Esports Ops & Milestones
-- **Official Role:** **Honor of Kings (India) Official Discord Moderator** (`TIG ML`) — tournament ops (*Torrential Blade*, *KIC India Qualifiers*) & player support
-- **Signature Mains:** **Tigreal** (MLBB) · **PandayJi** (Honor of Kings)
-- **Awards & Volunteering:** Coding Competition Finalist (2022) · 2nd Place Zonal Science Quiz · State Science Fair (3rd & 4th Place) · VIVO Pro Kabaddi League Volunteer (2019) · Lions Club Blood Donation Camp
-- **Channels:** [YouTube `@tigml`](https://www.youtube.com/@tigml) · [Instagram `@tig_moba`](https://www.instagram.com/tig_moba) · [Facebook `@MCARecaps`](https://www.facebook.com/MCARecaps) · [Twitch `tig_ml`](https://www.twitch.tv/tig_ml) · [Kick `tig-ml`](https://kick.com/tig-ml)
+<table>
+  <tr>
+    <td width="100%">
+      <img src="./assets/banner-gaming.svg" width="100%" alt="Gaming, Esports Ops and Milestones" />
+      <p>
+        <img src="https://img.shields.io/badge/OFFICIAL_MOD-Honor_of_Kings_India-A855F7?style=flat-square&labelColor=0D1426" alt="HoK Mod" />
+        <img src="https://img.shields.io/badge/MLBB_MAIN-Tigreal-F59E0B?style=flat-square&labelColor=0D1426" alt="Tigreal" />
+        <img src="https://img.shields.io/badge/HoK_MAIN-PandayJi-F43F5E?style=flat-square&labelColor=0D1426" alt="PandayJi" />
+        <img src="https://img.shields.io/badge/TOURNAMENTS-Torrential_Blade_·_KIC_Qualifiers-0EA5E9?style=flat-square&labelColor=0D1426" alt="Tournaments" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/CODING_2022-F59E0B?style=flat-square" alt="Coding 2022" /> &nbsp;<b>Finalist</b> — University-Level Coding Competition (2022)<br />
+        <img src="https://img.shields.io/badge/SCIENCE_FAIRS-10B981?style=flat-square" alt="Science Fairs" /> &nbsp;<b>2nd Place</b> Zonal Science Quiz · <b>3rd &amp; 4th Place</b> State-Level Science Fair<br />
+        <img src="https://img.shields.io/badge/VOLUNTEERING-3B82F6?style=flat-square" alt="Volunteering" /> &nbsp;<b>VIVO Pro Kabaddi League (2019)</b> &amp; Lions Club Blood Donation Camp
+      </p>
+      <p>
+        <a href="https://www.youtube.com/@tigml"><img src="https://img.shields.io/badge/YouTube-%40tigml-FF0000?style=flat-square&logo=youtube&logoColor=white&labelColor=0D1426" alt="YouTube" /></a>
+        <a href="https://www.instagram.com/tig_moba"><img src="https://img.shields.io/badge/Instagram-%40tig__moba-E4405F?style=flat-square&logo=instagram&logoColor=white&labelColor=0D1426" alt="Instagram" /></a>
+        <a href="https://www.facebook.com/MCARecaps"><img src="https://img.shields.io/badge/Facebook-MCARecaps-1877F2?style=flat-square&logo=facebook&logoColor=white&labelColor=0D1426" alt="Facebook" /></a>
+        <a href="https://www.twitch.tv/tig_ml"><img src="https://img.shields.io/badge/Twitch-tig__ml-9146FF?style=flat-square&logo=twitch&logoColor=white&labelColor=0D1426" alt="Twitch" /></a>
+        <a href="https://kick.com/tig-ml"><img src="https://img.shields.io/badge/Kick-tig--ml-53FC18?style=flat-square&logo=kick&logoColor=53FC18&labelColor=0D1426" alt="Kick" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -107,14 +142,31 @@
 ## 🚀 AI, Web & Client Projects
 <img src="./assets/neon-divider.svg" width="100%" alt="" />
 
-- **🤖 Project ROSA · Local AI Companion** (`Local LLMs · Python · ComfyUI · RVC`)  
-  Privacy-first desktop AI persona, voice conversion, and offline automation suite running locally on consumer RTX hardware.
-- **🌐 [Personal Portfolio Studio](https://roshan-panday.github.io/portfolio-website/)** · [GitHub](https://github.com/Roshan-Panday/portfolio-website) (`React · Vite · GSAP · Three.js`)  
-  Retro-modern interactive developer studio featuring 4 live themes, 43 Playground widgets, Studio Vault & offline guides.
-- **⚖️ [Juris Global Legal Solutions](https://jurisgloballegalsolution.com)** · [GitHub](https://github.com/Roshan-Panday/Juris-Global) (`HTML5 · CSS3 · JavaScript · Hostinger`)  
-  Production corporate law firm website and brand identity in New Delhi with practice architecture, careers portal & SEO.
-- **⚙️ AI Agents, MCP & Client Web Stack** (`PHP · MySQL · n8n · MCP · FFmpeg`)  
-  Custom **MCP servers**, **n8n** workflow pipelines, **Antigravity** agentic builds, client sites like [Bhandari Adventure](https://bhandariadventure.com), and `scrcpy` + FFmpeg streaming rigs.
+<table>
+  <tr>
+    <td width="100%">
+      <p>
+        <img src="https://img.shields.io/badge/LOCAL_AI-Project_ROSA-9569EE?style=flat-square&labelColor=0D1426" alt="Project ROSA" /> &nbsp;<b>Privacy-first desktop AI persona, voice conversion &amp; offline automation</b> on consumer RTX hardware.<br />
+        <img src="https://img.shields.io/badge/Local_LLMs-334155?style=flat-square" alt="Local LLMs" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/ComfyUI-10B981?style=flat-square" alt="ComfyUI" /> <img src="https://img.shields.io/badge/RVC-F59E0B?style=flat-square" alt="RVC" />
+      </p>
+      <hr />
+      <p>
+        <a href="https://roshan-panday.github.io/portfolio-website/"><img src="https://img.shields.io/badge/WEB_STUDIO-Personal_Portfolio-40C1C8?style=flat-square&labelColor=0D1426" alt="Personal Portfolio" /></a> &nbsp;<b>Interactive developer studio</b> (<a href="https://github.com/Roshan-Panday/portfolio-website">GitHub Repo</a>) with 4 live themes, 43 Playground widgets &amp; Studio Vault.<br />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square" alt="Vite" /> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square" alt="GSAP" /> <img src="https://img.shields.io/badge/Three.js-0F172A?style=flat-square" alt="Three.js" />
+      </p>
+      <hr />
+      <p>
+        <a href="https://jurisgloballegalsolution.com"><img src="https://img.shields.io/badge/CLIENT_SITE-Juris_Global_Legal-F59E0B?style=flat-square&labelColor=0D1426" alt="Juris Global" /></a> &nbsp;<b>Corporate law firm platform &amp; brand system</b> in New Delhi (<a href="https://github.com/Roshan-Panday/Juris-Global">GitHub Repo</a>) with practice pages &amp; careers portal.<br />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat-square" alt="Hostinger" />
+      </p>
+      <hr />
+      <p>
+        <a href="https://bhandariadventure.com"><img src="https://img.shields.io/badge/AI_%26_CLIENTS-MCP,_n8n_%26_Client_Stack-10B981?style=flat-square&labelColor=0D1426" alt="AI and Clients" /></a> &nbsp;<b>Custom MCP servers, n8n workflows, Antigravity builds</b>, <a href="https://bhandariadventure.com">Bhandari Adventure</a> &amp; <code>scrcpy</code> broadcast rigs.<br />
+        <img src="https://img.shields.io/badge/PHP_%2F_MySQL-777BB4?style=flat-square" alt="PHP MySQL" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square" alt="n8n" /> <img src="https://img.shields.io/badge/MCP_Servers-8B5CF6?style=flat-square" alt="MCP Servers" /> <img src="https://img.shields.io/badge/FFmpeg-059669?style=flat-square" alt="FFmpeg" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 84" width="100%" role="img" aria-label="Education, Certifications and Experience">
+  <defs>
+    <linearGradient id="edBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071022" />
+      <stop offset="100%" stop-color="#0B1E38" />
+    </linearGradient>
+    <linearGradient id="edStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="60%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="837" height="81" rx="12" fill="url(#edBg)" stroke="url(#edStroke)" stroke-width="1.6" />
+  <rect x="18" y="17" width="50" height="50" rx="12" fill="#083344" stroke="#22D3EE" stroke-width="1.5" />
+  <!-- Minimal Terminal + Degree Icon -->
+  <polyline points="30,36 40,42 30,48" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="44" y1="49" x2="56" y2="49" stroke="#34D399" stroke-width="3" stroke-linecap="round" />
+  <text x="84" y="40" class="sans" font-size="25" font-weight="800" fill="#F8FAFC">Education, Certifications &amp; Experience</text>
+  <text x="84" y="64" class="sans" font-size="16" font-weight="600" fill="#7DD3FC">LL.B. (Hons.) · MCA &amp; BCA · Cisco CCNA · 2020–Present Work Log</text>
+</svg>

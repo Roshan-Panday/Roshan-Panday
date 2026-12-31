@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 84" width="100%" role="img" aria-label="Gaming, Esports Ops and Milestones">
+  <defs>
+    <linearGradient id="gaBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#110924" />
+      <stop offset="100%" stop-color="#221238" />
+    </linearGradient>
+    <linearGradient id="gaStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="60%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="837" height="81" rx="12" fill="url(#gaBg)" stroke="url(#gaStroke)" stroke-width="1.6" />
+  <rect x="18" y="17" width="50" height="50" rx="12" fill="#2E1065" stroke="#F59E0B" stroke-width="1.5" />
+  <!-- Shield / Trophy Emblem -->
+  <path d="M 43 27 L 57 33 V 44 C 57 52 50 57 43 60 C 36 57 29 52 29 44 V 33 Z" fill="none" stroke="#FBBF24" stroke-width="2.6" stroke-linejoin="round" />
+  <polygon points="43,36 45.5,41 51,41.8 47,45.5 48,51 43,48.2 38,51 39,45.5 35,41.8 40.5,41" fill="#FBBF24" />
+  <text x="84" y="40" class="sans" font-size="25" font-weight="800" fill="#F8FAFC">Gaming, Esports Ops &amp; Milestones</text>
+  <text x="84" y="64" class="sans" font-size="16" font-weight="600" fill="#FDE68A">Creator Tag: TIG ML · HoK India Official Discord Mod · Awards</text>
+</svg>
