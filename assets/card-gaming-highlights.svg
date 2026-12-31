@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 286" width="100%" role="img" aria-label="Gaming Creator Hub TIG ML and Highlights">
+  <defs>
+    <linearGradient id="gmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14" />
+      <stop offset="100%" stop-color="#190E29" />
+    </linearGradient>
+    <linearGradient id="gmBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="577" height="283" rx="14" fill="url(#gmBg)" stroke="url(#gmBorder)" stroke-opacity="0.7" stroke-width="1.5" />
+
+  <!-- Card Header -->
+  <rect x="2" y="2" width="576" height="36" rx="12" fill="#100A1F" />
+  <line x1="2" y1="38" x2="578" y2="38" stroke="#1E293B" stroke-width="1" />
+  <circle cx="22" cy="20" r="4" fill="#F59E0B" />
+  <text x="34" y="24" class="sans" font-size="13" font-weight="800" fill="#F8FAFC">GAMING, ESPORTS OPS &amp; ACHIEVEMENTS</text>
+  <rect x="444" y="10" width="118" height="20" rx="5" fill="#451A03" stroke="#F59E0B" stroke-width="1" />
+  <text x="503" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FDE68A">CREATOR: TIG ML</text>
+
+  <!-- Creator Identity Cards -->
+  <text x="22" y="60" class="mono" font-size="10" font-weight="700" fill="#FCD34D" letter-spacing="0.8">COMMUNITY OPS &amp; MAINS</text>
+
+  <rect x="22" y="69" width="298" height="44" rx="7" fill="#0F0B20" stroke="#7E22CE" stroke-width="1.1" />
+  <text x="34" y="87" class="sans" font-size="12.5" font-weight="800" fill="#F8FAFC">Honor of Kings (India) Official Mod</text>
+  <text x="34" y="103" class="mono" font-size="9.5" fill="#D8B4FE">Torrential Blade · KIC India Qualifiers</text>
+
+  <rect x="330" y="69" width="228" height="44" rx="7" fill="#0F0B20" stroke="#B45309" stroke-width="1.1" />
+  <text x="342" y="87" class="sans" font-size="12.5" font-weight="800" fill="#F8FAFC">Mains: Tigreal · PandayJi</text>
+  <text x="342" y="103" class="mono" font-size="9.5" fill="#FDE68A">MLBB Tank · HoK Arena</text>
+
+  <!-- Achievements & Highlights -->
+  <text x="22" y="136" class="mono" font-size="10" font-weight="700" fill="#FCD34D" letter-spacing="0.8">AWARDS, VOLUNTEERING &amp; MILESTONES</text>
+
+  <rect x="22" y="145" width="536" height="96" rx="8" fill="#080A17" stroke="#1E293B" stroke-width="1.1" />
+
+  <rect x="34" y="156" width="76" height="16" rx="4" fill="#451A03" />
+  <text x="72" y="167" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#FDE68A">CODING 22</text>
+  <text x="122" y="168" class="sans" font-size="12" font-weight="700" fill="#F1F5F9">Finalist · University-Level Coding Competition (2022)</text>
+
+  <rect x="34" y="178" width="76" height="16" rx="4" fill="#064E3B" />
+  <text x="72" y="189" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#A7F3D0">SCIENCE</text>
+  <text x="122" y="190" class="sans" font-size="12" fill="#CBD5E1">2nd Place Zonal Science Quiz · State Science Fair (3rd &amp; 4th)</text>
+
+  <rect x="34" y="200" width="76" height="16" rx="4" fill="#1E293B" />
+  <text x="72" y="211" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#CBD5E1">VOLUNTEER</text>
+  <text x="122" y="212" class="sans" font-size="12" fill="#CBD5E1">VIVO Pro Kabaddi League (2019) &amp; Lions Blood Donation Camp</text>
+
+  <rect x="34" y="220" width="76" height="16" rx="4" fill="#1E293B" />
+  <text x="72" y="231" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#C4B5FD">CHANNELS</text>
+  <text x="122" y="232" class="sans" font-size="12" fill="#CBD5E1">YT @tigml · IG @tig_moba · FB @MCARecaps · Twitch/Kick</text>
+
+  <!-- Creator Tagline Footer Bar -->
+  <rect x="22" y="250" width="536" height="24" rx="6" fill="#120B22" stroke="#1E293B" />
+  <text x="34" y="266" class="mono" font-size="10.5" fill="#94A3B8">ROLE: <tspan fill="#FBBF24" font-weight="700">Builder by day · Law student &amp; Tigreal Flicker-Ult main by night</tspan></text>
+</svg>

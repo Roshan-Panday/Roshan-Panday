@@ -64,11 +64,9 @@
     <path d="M 1164 110 H 1182 V 94" fill="none" stroke="#40C1C8" stroke-width="1.8" />
 
     <text x="600" y="90" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#EEF9FB" letter-spacing="0.6">
-      <tspan fill="#34D399">[EOF]</tspan>
-      <tspan fill="#64748B"> // </tspan>
-      CODE · LOCAL AI · LAW · GAMING
-      <tspan fill="#F59E0B"> · </tspan>
-      <tspan fill="#40C1C8">ROSHAN PANDAY ("PANDAY JI")</tspan>
+      <tspan fill="#34D399">ROSHAN PANDAY ("PANDAY JI")</tspan>
+      <tspan fill="#64748B">  •  </tspan>
+      DESKTOP APPS · LOCAL AI · LAW · GAMING
       <tspan fill="#FBBF24" class="blink"> █</tspan>
     </text>
 

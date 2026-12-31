@@ -13,17 +13,26 @@
   <a href="https://www.linkedin.com/in/pandayroshan/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1426" alt="LinkedIn" /></a>
   <a href="mailto:pandayroshan99@gmail.com"><img src="https://img.shields.io/badge/MAIL-PANDAYROSHAN99-9569EE?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1426" alt="Email" /></a>
   <a href="https://www.youtube.com/@tigml"><img src="https://img.shields.io/badge/YOUTUBE-%40TIGML-FF0000?style=flat-square&logo=youtube&logoColor=white&labelColor=0D1426" alt="YouTube" /></a>
-  <a href="https://kick.com/tig-ml"><img src="https://img.shields.io/badge/KICK-TIG--ML-53FC18?style=flat-square&logo=kick&logoColor=black&labelColor=0D1426" alt="Kick" /></a>
+  <a href="https://kick.com/tig-ml"><img src="https://img.shields.io/badge/KICK-TIG--ML-53FC18?style=flat-square&logo=kick&logoColor=53FC18&labelColor=0D1426" alt="Kick" /></a>
   <img src="https://komarev.com/ghpvc/?username=Roshan-Panday&color=F59E0B&style=flat-square&labelColor=0D1426&label=VIEWS&abbreviated=true" alt="Profile Views" />
 </p>
 
 </div>
 
----
+<!-- Profile, Education & Creator Overview (At Top & Immediately Visible) -->
+<p align="center">
+  <img src="./assets/sec-about.svg" width="100%" alt="Profile, Credentials and Creator Hub" />
+</p>
 
-### `01 // DESKTOP_FLAGSHIPS` · *Windows x64 Open-Source Apps*
+<p align="center">
+  <a href="https://roshan-panday.github.io/portfolio-website/"><img src="./assets/card-profile-edu.svg" width="49%" alt="Developer Profile, Education and Career Timeline" /></a>
+  <a href="https://www.youtube.com/@tigml"><img src="./assets/card-gaming-highlights.svg" width="49%" alt="Gaming, Esports Ops and Achievements" /></a>
+</p>
 
-> Two zero-bloat native desktop apps built &amp; shipped end-to-end with pre-built `.exe` installers.
+<!-- Flagship Windows Desktop Apps -->
+<p align="center">
+  <img src="./assets/sec-apps.svg" width="100%" alt="Flagship Windows Desktop Apps" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Roshan-Panday/pulseyt-music"><img src="./assets/card-pulseyt.svg" width="49%" alt="PulseYT Music Desktop App Card" /></a>
@@ -37,7 +46,7 @@
 </p>
 
 <details>
-<summary><b>📸 Peek Inside PulsePDF's Real UI Screens (Reader · Organizer · Offline Toolkit)</b></summary>
+<summary><b>📸 Preview PulsePDF's Real Desktop UI (Reader · Page Organizer · Offline Tools Hub)</b></summary>
 <br />
 
 <p align="center">
@@ -51,9 +60,10 @@
 
 </details>
 
----
-
-### `02 // AI_WEB_&_CLIENT_CARTRIDGES`
+<!-- AI, Web & Client Projects -->
+<p align="center">
+  <img src="./assets/sec-projects.svg" width="100%" alt="AI, Web and Client Projects" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Roshan-Panday"><img src="./assets/card-rosa.svg" width="49%" alt="Project ROSA" /></a>
@@ -64,13 +74,10 @@
   <a href="https://bhandariadventure.com"><img src="./assets/card-ailab.svg" width="49%" alt="AI Agents, MCP and Client Stack" /></a>
 </p>
 
+<!-- Tech Stack & Daily Toolchain -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Roshan-Panday/Roshan-Panday/output/featured-repos.svg" width="100%" alt="Live Repository Cartridges Snapshot" />
+  <img src="./assets/sec-stack.svg" width="100%" alt="Tech Stack and Daily Toolchain" />
 </p>
-
----
-
-### `03 // ACTIVE_LOADOUT` · *Stack &amp; Toolchain*
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1426" alt="TypeScript" />
@@ -93,9 +100,10 @@
   <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white&labelColor=0D1426" alt="OBS Studio" />
 </p>
 
----
-
-### `04 // LIVE_TELEMETRY`
+<!-- GitHub Analytics, Live Repo Data & Contribution Snake -->
+<p align="center">
+  <img src="./assets/sec-stats.svg" width="100%" alt="GitHub Analytics and Live Repository Data" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Roshan-Panday/Roshan-Panday/output/github-stats.svg" width="49%" alt="GitHub Telemetry" />
@@ -103,10 +111,15 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Roshan-Panday/Roshan-Panday/output/featured-repos.svg" width="100%" alt="Live Repository Telemetry" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Roshan-Panday/Roshan-Panday/output/activity-graph.svg" width="100%" alt="30-Day Contribution Pulse" />
 </p>
 
 <p align="center">
+  <img src="./assets/snake-header.svg" width="100%" alt="Contribution Snake Past 52 Weeks Legend" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Roshan-Panday/Roshan-Panday/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Roshan-Panday/Roshan-Panday/output/github-contribution-grid-snake.svg" />
@@ -114,45 +127,10 @@
   </picture>
 </p>
 
----
-
-### `05 // MEMORY_BANKS`
-
-<details>
-<summary><b>🧰 [BANK_A] Full Tech Stack, Desktop Toolchains &amp; AI Lab</b></summary>
-<br />
-
-- **Desktop &amp; Web:** Electron 45, Tauri v2, Rust, React 19, TypeScript, Vite, Tailwind CSS, GSAP, Three.js, PDF.js, `@cantoo/pdf-lib`, Web Audio API
-- **Backend &amp; Scripting:** Node.js, Python, PHP, MySQL, REST &amp; GraphQL APIs, ADB / `scrcpy` / FFmpeg pipelines
-- **Local AI &amp; Automation:** RTX 3070 Ti local LLM inference, ComfyUI, n8n workflows, Model Context Protocol (MCP) servers, RVC voice conversion
-- **Media, Ops &amp; Deployment:** GitHub Actions, GitHub Pages, Hostinger, Windows, WSL2, OBS Studio, HandBrake (NVENC), DaVinci Resolve, CorelDRAW
-
-</details>
-
-<details>
-<summary><b>🎮 [BANK_B] Gaming &amp; Creator Hub (TIG ML)</b></summary>
-<br />
-
-- **Honor of Kings (India) Official Discord Moderator (`TIG ML`):** Community ops, creator guidelines, player support tickets &amp; tournament coordination (*Torrential Blade*, *KIC India Qualifiers*)
-- **Signature Mains:** **Tigreal** (MLBB) · **PandayJi** (Honor of Kings)
-- **Channels:** [YouTube `@tigml`](https://www.youtube.com/@tigml) · [Instagram `@tig_moba`](https://www.instagram.com/tig_moba) · [Facebook `@MCARecaps`](https://www.facebook.com/MCARecaps) · [Twitch `tig_ml`](https://www.twitch.tv/tig_ml) · [Kick `tig-ml`](https://kick.com/tig-ml)
-
-</details>
-
-<details>
-<summary><b>📜 [BANK_C] Education, Experience Log &amp; Trivia</b></summary>
-<br />
-
-- **Academic:** **1st-Sem LL.B. (Hons.)** *(Current)* · **MCA** (First Division) · **BCA** (First Division)
-- **Cisco Networking Academy:** CCNA (Introduction to Networks) · Cybersecurity Essentials · Python (PCAP) · Computer Hardware Basics
-- **Experience Timeline:** Independent Web &amp; AI Builder *(Jan 2024 – Present · Ignite Node)* · HoK India Official Creator &amp; Mod · Technical Support Assistant at MSB E-Trade Securities *(2023)* · Website &amp; Office Coordinator at Labour Party of India *(2021–2022)* · Executive Office Assistant at Shanti Samaj Sevi Samiti *(2020–2021)*
-- **Highlights:** University-Level Coding Competition Finalist (2022) · Zonal Science Quiz 2nd Place · VIVO Pro Kabaddi League Volunteer (2019)
-
-</details>
-
----
-
-### `06 // COMMS_LINK`
+<!-- Connect & Social Channels -->
+<p align="center">
+  <img src="./assets/sec-connect.svg" width="100%" alt="Connect and Social Channels" />
+</p>
 
 <p align="center">
   <a href="https://roshan-panday.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-40C1C8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1426" alt="Portfolio" /></a>
@@ -161,7 +139,7 @@
   <a href="https://www.youtube.com/@tigml"><img src="https://img.shields.io/badge/YouTube-%40tigml-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1426" alt="YouTube" /></a>
   <a href="https://www.instagram.com/tig_moba"><img src="https://img.shields.io/badge/Instagram-%40tig__moba-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1426" alt="Instagram" /></a>
   <a href="https://www.twitch.tv/tig_ml"><img src="https://img.shields.io/badge/Twitch-tig__ml-9146FF?style=for-the-badge&logo=twitch&logoColor=white&labelColor=0D1426" alt="Twitch" /></a>
-  <a href="https://kick.com/tig-ml"><img src="https://img.shields.io/badge/Kick-tig--ml-53FC18?style=for-the-badge&logo=kick&logoColor=black&labelColor=0D1426" alt="Kick" /></a>
+  <a href="https://kick.com/tig-ml"><img src="https://img.shields.io/badge/Kick-tig--ml-53FC18?style=for-the-badge&logo=kick&logoColor=53FC18&labelColor=0D1426" alt="Kick" /></a>
 </p>
 
 <!-- Retro CRT Footer Wave -->

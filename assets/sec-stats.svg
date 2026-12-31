@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="100%" role="img" aria-label="GitHub Analytics and Activity">
+  <defs>
+    <linearGradient id="s5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="50%" stop-color="#9569EE" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="4" width="1198" height="40" rx="10" fill="#080D1A" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="12" y="13" width="4" height="22" rx="2" fill="#FBBF24" />
+  <circle cx="28" cy="24" r="4" fill="#9569EE" />
+  <text x="42" y="29" class="sans" font-size="16" font-weight="800" fill="#F8FAFC" letter-spacing="0.6">GITHUB ANALYTICS &amp; LIVE REPOSITORY DATA</text>
+  <text x="1182" y="28" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#FDE68A">AUTO-COMPILED DAILY VIA GITHUB ACTIONS</text>
+  <line x1="12" y1="43" x2="1188" y2="43" stroke="url(#s5)" stroke-width="1.5" />
+</svg>

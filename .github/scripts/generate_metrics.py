@@ -590,7 +590,7 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
     <rect x="0" y="0" width="1000" height="226" fill="url(#frBg)"/>
     <rect x="0" y="0" width="1000" height="42" fill="#091020"/>
     <circle cx="24" cy="22" r="3.5" fill="#FBBF24"/>
-    <text x="36" y="26" class="mono" font-size="13" font-weight="700" fill="#EEF9FB" letter-spacing="0.8">[04] REPO_CARTRIDGES.ROM</text>
+    <text x="36" y="26" class="sans" font-size="13" font-weight="800" fill="#EEF9FB" letter-spacing="0.6">LIVE REPOSITORY TELEMETRY</text>
     <text x="976" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#40C1C8">github.com/{html.escape(USERNAME)}</text>
     <line x1="0" y1="42" x2="1000" y2="42" stroke="#1E293B" stroke-width="1"/>
 
