@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" width="100%" role="img" aria-label="PulseYT Music Visual Banner">
+  <defs>
+    <linearGradient id="ytBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16" />
+      <stop offset="100%" stop-color="#191030" />
+    </linearGradient>
+    <linearGradient id="ytStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="ytArt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="55%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="eqB" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="60%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+      .eq1 { animation: e1 1.0s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
+      .eq2 { animation: e2 0.8s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
+      .eq3 { animation: e3 1.2s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
+      @keyframes e1 { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
+      @keyframes e2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+      @keyframes e3 { 0%, 100% { transform: scaleY(0.6); } 50% { transform: scaleY(1); } }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="457" height="113" rx="12" fill="url(#ytBg)" stroke="url(#ytStroke)" stroke-width="1.6" />
+  <rect x="18" y="23" width="70" height="70" rx="14" fill="url(#ytArt)" />
+  <circle cx="53" cy="58" r="18" fill="#090D1A" fill-opacity="0.52" />
+  <polygon points="47,48 47,68 64,58" fill="#FFFFFF" />
+  <text x="104" y="56" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">PulseYT Music</text>
+  <text x="104" y="82" class="sans" font-size="16" font-weight="600" fill="#FDA4AF">YouTube Music Desktop · v1.0</text>
+  <g fill="url(#eqB)">
+    <rect x="358" y="34" width="9" height="48" rx="3" class="eq1" />
+    <rect x="373" y="34" width="9" height="48" rx="3" class="eq2" />
+    <rect x="388" y="34" width="9" height="48" rx="3" class="eq3" />
+    <rect x="403" y="34" width="9" height="48" rx="3" class="eq2" />
+    <rect x="418" y="34" width="9" height="48" rx="3" class="eq1" />
+    <rect x="433" y="34" width="9" height="48" rx="3" class="eq3" />
+  </g>
+</svg>

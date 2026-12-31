@@ -315,7 +315,7 @@ def render_stats_svg(data: dict[str, Any], updated: str) -> str:
     <rect x="0" y="0" width="495" height="195" fill="url(#stBg)"/>
     <rect x="0" y="0" width="495" height="44" fill="#091020"/>
     <circle cx="24" cy="24" r="3.5" fill="#34D399"/>
-    <text x="36" y="28" class="mono" font-size="12.5" font-weight="700" fill="#EEF9FB" letter-spacing="0.8">[01] TELEMETRY.LOG</text>
+    <text x="36" y="28" class="mono" font-size="13.5" font-weight="700" fill="#EEF9FB" letter-spacing="0.5">GITHUB STATS</text>
     <text x="471" y="28" text-anchor="end" class="mono" font-size="10" fill="#64748B">UTC {html.escape(updated)}</text>
     <line x1="0" y1="44" x2="495" y2="44" stroke="#1E293B" stroke-width="1"/>
 
@@ -396,7 +396,7 @@ def render_languages_svg(data: dict[str, Any]) -> str:
     <rect x="0" y="0" width="495" height="195" fill="url(#lgBg)"/>
     <rect x="0" y="0" width="495" height="44" fill="#091020"/>
     <circle cx="24" cy="24" r="3.5" fill="#40C1C8"/>
-    <text x="36" y="28" class="mono" font-size="12.5" font-weight="700" fill="#EEF9FB" letter-spacing="0.8">[02] LANG_MATRIX.BIN</text>
+    <text x="36" y="28" class="mono" font-size="13.5" font-weight="700" fill="#EEF9FB" letter-spacing="0.5">TOP LANGUAGES</text>
     <text x="471" y="28" text-anchor="end" class="mono" font-size="10" fill="#FBBF24">REPO BYTES</text>
     <line x1="0" y1="44" x2="495" y2="44" stroke="#1E293B" stroke-width="1"/>
 
@@ -590,7 +590,7 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
     <rect x="0" y="0" width="1000" height="226" fill="url(#frBg)"/>
     <rect x="0" y="0" width="1000" height="42" fill="#091020"/>
     <circle cx="24" cy="22" r="3.5" fill="#FBBF24"/>
-    <text x="36" y="26" class="sans" font-size="13" font-weight="800" fill="#EEF9FB" letter-spacing="0.6">LIVE REPOSITORY TELEMETRY</text>
+    <text x="36" y="26" class="sans" font-size="14" font-weight="800" fill="#EEF9FB" letter-spacing="0.5">LIVE REPOSITORIES</text>
     <text x="976" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#40C1C8">github.com/{html.escape(USERNAME)}</text>
     <line x1="0" y1="42" x2="1000" y2="42" stroke="#1E293B" stroke-width="1"/>
 
