@@ -30,10 +30,12 @@ LANG_COLORS: dict[str, str] = {
     "SCSS": "#C6538C",
     "C++": "#F34B7D",
     "Java": "#B07219",
+    "Rust": "#DEA584",
 }
 
 REPO_FALLBACK_DESC: dict[str, str] = {
     "pulseyt-music": "Electron + Vite + React + TS client for YouTube Music",
+    "pulse-pdf": "Tauri v2 + Rust + React offline Windows PDF Reader & Toolkit",
     "portfolio-website": "React + Vite + GSAP animated portfolio on GitHub Pages",
     "Juris-Global": "Corporate law firm website (jurisgloballegalsolution.com)",
     "Blue-Heaven": "Official website for Blue Heaven Camp in the Himalayas",
@@ -43,7 +45,7 @@ LANG_DISPLAY: dict[str, str] = {
     "Visual Basic .NET": "VB.NET",
 }
 
-FEATURED_ORDER = ["pulseyt-music", "portfolio-website", "Juris-Global", "Blue-Heaven"]
+FEATURED_ORDER = ["pulseyt-music", "pulse-pdf", "portfolio-website", "Juris-Global"]
 
 GRAPHQL_QUERY = """
 query($login: String!) {

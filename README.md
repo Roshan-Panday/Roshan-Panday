@@ -43,7 +43,7 @@
     <td width="44%" valign="top">
       <h3>🕹️ CURRENT_QUEST</h3>
       <ul>
-        <li><b>Desktop &amp; Web:</b> Scaling <b>PulseYT Music</b> &amp; GSAP-powered web experiences</li>
+        <li><b>Desktop &amp; Web:</b> Shipping <b>PulseYT Music</b> (Electron) &amp; <b>PulsePDF</b> (Tauri v2) + GSAP web studios</li>
         <li><b>Local AI Lab:</b> Running <b>Project ROSA</b>, ComfyUI, n8n &amp; MCP server workflows</li>
         <li><b>Law × Tech:</b> 1st-Sem <b>LL.B. (Hons.)</b> alongside client web delivery</li>
         <li><b>Broadcast:</b> Streaming &amp; modding with <b>TIG ML</b> across YouTube, Twitch &amp; Kick</li>
@@ -59,35 +59,41 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><code>ROM_01</code> · <a href="https://github.com/Roshan-Panday/pulseyt-music">PulseYT Music</a></h3>
-      <p>Zero-bloat open-source YouTube Music desktop client built for speed and audiophile control.</p>
-      <p><b>Stack:</b> <code>Electron</code> · <code>Vite</code> · <code>React</code> · <code>TypeScript</code><br />
-      <b>Loadout:</b> LRCLIB synced lyrics, 10-band Web Audio EQ, translucent mini-player &amp; Discord Rich Presence.</p>
+      <h3><code>ROM_01</code> · <a href="https://github.com/Roshan-Panday/pulseyt-music">PulseYT Music</a> · <a href="https://github.com/Roshan-Panday/pulseyt-music/releases/tag/v1.0.0"><code>v1.0.0 .exe</code></a></h3>
+      <p>Zero-bloat, login-free open-source YouTube Music Windows desktop player built for speed and audiophile control.</p>
+      <p><b>Stack:</b> <code>Electron</code> · <code>React</code> · <code>TypeScript</code> · <code>Vite</code><br />
+      <b>Loadout:</b> LRCLIB synced lyrics (±60s offset), 10-band Web Audio EQ, translucent mini-player, local playlists &amp; Discord Rich Presence.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><code>ROM_02</code> · Project ROSA</h3>
+      <h3><code>ROM_02</code> · <a href="https://github.com/Roshan-Panday/pulse-pdf">PulsePDF</a> · <a href="https://github.com/Roshan-Panday/pulse-pdf/releases/tag/v1.0.0"><code>v1.0.0 .exe</code></a></h3>
+      <p>Fast, lightweight, 100% offline Windows PDF Reader, Page Editor &amp; Toolkit with zero cloud uploads or telemetry.</p>
+      <p><b>Stack:</b> <code>Tauri v2</code> · <code>Rust</code> · <code>React</code> · <code>TypeScript</code> · <code>PDF.js</code> · <code>pdf-lib</code><br />
+      <b>Loadout:</b> Multi-tab reader, Sepia Reading Mode, continuous 2-page spread &amp; pinch zoom, Add Text/Whiteout/Highlight/E-Sign, Organizer &amp; AES-256 toolkit.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><code>ROM_03</code> · Project ROSA</h3>
       <p>Privacy-first local AI desktop companion &amp; virtual creator persona pipeline on consumer RTX hardware.</p>
       <p><b>Stack:</b> <code>Local LLMs</code> · <code>Python</code> · <code>ComfyUI</code> · <code>RVC</code><br />
       <b>Loadout:</b> Offline persona inference, voice conversion experiments &amp; modular automation hooks.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3><code>ROM_03</code> · <a href="https://roshan-panday.github.io/portfolio-website/">Personal Portfolio</a></h3>
+      <h3><code>ROM_04</code> · <a href="https://roshan-panday.github.io/portfolio-website/">Personal Portfolio</a></h3>
       <p>Retro-modern interactive developer studio (<a href="https://github.com/Roshan-Panday/portfolio-website">repo</a>) shipped via GitHub Pages &amp; Actions.</p>
       <p><b>Stack:</b> <code>React</code> · <code>Vite</code> · <code>GSAP</code> · <code>Three.js</code><br />
       <b>Loadout:</b> 4 live themes, 43 Playground widgets, Studio Vault &amp; offline ROSA guide.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3><code>ROM_04</code> · <a href="https://jurisgloballegalsolution.com">Juris Global Legal Solutions</a></h3>
+      <h3><code>ROM_05</code> · <a href="https://jurisgloballegalsolution.com">Juris Global Legal Solutions</a></h3>
       <p>Production corporate law firm web platform &amp; brand system in New Delhi (<a href="https://github.com/Roshan-Panday/Juris-Global">repo</a>).</p>
       <p><b>Stack:</b> <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Hostinger</code><br />
       <b>Loadout:</b> Brand identity (<code>Est. 2009</code>), practice architecture, careers portal &amp; SEO.</p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><code>EXP_05</code> · Local AI &amp; Automation Experiments</h3>
+    <td width="50%" valign="top">
+      <h3><code>EXP_06</code> · Local AI &amp; Automation Experiments</h3>
       <p>Hands-on R&amp;D lab: <b>ComfyUI</b> pipelines, <b>n8n</b> workflow automation, custom <b>MCP servers</b>, <b>RVC voice conversion</b>, and <b>Antigravity</b> agentic workflows — alongside client builds like <a href="https://bhandariadventure.com">Bhandari Adventure</a> and low-latency <code>scrcpy</code> + FFmpeg mobile broadcast scripts.</p>
     </td>
   </tr>
@@ -110,6 +116,8 @@
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1426" alt="React" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=0D1426" alt="Vite" />
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white&labelColor=0D1426" alt="Electron" />
+  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white&labelColor=0D1426" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Rust-CE412B?style=for-the-badge&logo=rust&logoColor=white&labelColor=0D1426" alt="Rust" />
   <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white&labelColor=0D1426" alt="GSAP" />
 </p>
 
@@ -163,7 +171,7 @@
 <summary><b>🧰 [BANK_A] Full Tech Stack, AI &amp; Creator Toolchain</b></summary>
 <br />
 
-- **Frontend & Apps:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Vite, Electron, GSAP, Tailwind CSS, Three.js, Matter.js, Web Audio API
+- **Frontend & Apps:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Vite, Electron, Tauri v2, Rust, PDF.js, GSAP, Tailwind CSS, Three.js, Matter.js, Web Audio API
 - **Backend & Scripting:** Node.js, Python, PHP, MySQL, REST & GraphQL APIs, ADB / `scrcpy` / FFmpeg pipelines
 - **Local AI & Automation:** ComfyUI, n8n, Model Context Protocol (MCP) servers, RVC voice conversion, local LLM testing & Antigravity workflows
 - **Media, Ops & Systems:** GitHub Actions, GitHub Pages, Hostinger, Linux WSL2, Windows, OBS Studio, HandBrake (NVENC), DaVinci Resolve, CapCut, Clipchamp, CorelDRAW
