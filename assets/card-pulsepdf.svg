@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 310" width="100%" role="img" aria-label="PulsePDF Desktop Flagship Card">
+  <defs>
+    <linearGradient id="pdfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14" />
+      <stop offset="100%" stop-color="#0C172B" />
+    </linearGradient>
+    <linearGradient id="pdfBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <pattern id="pdfGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.5" stroke-opacity="0.45" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+      .pulseDot { animation: pDot 2s ease-in-out infinite; }
+      @keyframes pDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="577" height="307" rx="14" fill="url(#pdfBg)" stroke="url(#pdfBorder)" stroke-width="1.6" />
+  <rect x="2" y="2" width="576" height="306" rx="14" fill="url(#pdfGrid)" />
+
+  <!-- Top Header Strip -->
+  <rect x="2" y="2" width="576" height="36" rx="12" fill="#0A1020" />
+  <line x1="2" y1="38" x2="578" y2="38" stroke="#1E293B" stroke-width="1" />
+  <circle cx="22" cy="20" r="4.5" fill="#38BDF8" class="pulseDot" />
+  <text x="34" y="24" class="mono" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">ROM_02 // OFFLINE PDF WORKSPACE</text>
+  <rect x="442" y="10" width="120" height="20" rx="5" fill="#082F49" stroke="#38BDF8" stroke-width="1" />
+  <text x="502" y="24" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#BAE6FD">3.0 MB SETUP</text>
+
+  <!-- Title & Copy -->
+  <text x="24" y="72" class="sans" font-size="25" font-weight="800" fill="#F8FAFC">PulsePDF</text>
+  <rect x="150" y="54" width="114" height="20" rx="10" fill="#052E16" stroke="#34D399" stroke-width="1" />
+  <text x="207" y="68" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">100% OFFLINE</text>
+
+  <text x="24" y="96" class="sans" font-size="12.5" fill="#94A3B8">Multi-tab PDF Reader, Sepia Reading Mode, 2-Page Spread,</text>
+  <text x="24" y="114" class="sans" font-size="12.5" fill="#94A3B8">Text/Whiteout/E-Sign, Page Organizer &amp; AES-256 Toolkit.</text>
+
+  <!-- Mini App Window Mockup -->
+  <rect x="24" y="130" width="532" height="122" rx="10" fill="#070B16" stroke="#283548" stroke-width="1.2" />
+  <rect x="24" y="130" width="532" height="22" rx="10" fill="#0D1528" />
+  <!-- Switcher Pill in Mockup -->
+  <rect x="218" y="134" width="144" height="14" rx="7" fill="#1E293B" />
+  <rect x="220" y="135" width="46" height="12" rx="6" fill="#0EA5E9" />
+  <text x="243" y="144" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#FFFFFF">Read</text>
+  <text x="290" y="144" text-anchor="middle" class="mono" font-size="7.5" fill="#94A3B8">Organize</text>
+  <text x="338" y="144" text-anchor="middle" class="mono" font-size="7.5" fill="#94A3B8">Tools</text>
+  <text x="40" y="144" class="mono" font-size="8.5" font-weight="700" fill="#38BDF8">Tabs · Pinch Zoom</text>
+
+  <!-- Left Sidebar Mini Thumbnails -->
+  <rect x="32" y="158" width="56" height="86" rx="6" fill="#0B1325" stroke="#1E293B" stroke-width="1" />
+  <rect x="42" y="166" width="36" height="32" rx="3" fill="#F5ECD8" stroke="#38BDF8" stroke-width="1.2" />
+  <rect x="42" y="204" width="36" height="32" rx="3" fill="#E2E8F0" fill-opacity="0.7" />
+
+  <!-- Dual Side-by-Side 2-Page Book Preview inside Mockup -->
+  <rect x="130" y="158" width="124" height="72" rx="4" fill="#F5ECD8" />
+  <rect x="142" y="168" width="84" height="6" rx="2" fill="#334155" />
+  <rect x="142" y="180" width="96" height="4" rx="1.5" fill="#64748B" />
+  <rect x="142" y="188" width="66" height="6" rx="2" fill="#FDE047" fill-opacity="0.85" />
+  <rect x="142" y="198" width="90" height="4" rx="1.5" fill="#64748B" />
+  <circle cx="236" cy="212" r="7" fill="#F59E0B" />
+  <text x="236" y="215" text-anchor="middle" class="mono" font-size="8" font-weight="800" fill="#FFFFFF">1</text>
+
+  <rect x="266" y="158" width="124" height="72" rx="4" fill="#F5ECD8" />
+  <rect x="278" y="168" width="80" height="6" rx="2" fill="#334155" />
+  <rect x="278" y="180" width="98" height="4" rx="1.5" fill="#64748B" />
+  <rect x="278" y="189" width="90" height="4" rx="1.5" fill="#64748B" />
+  <!-- Signature Stroke Preview -->
+  <path d="M 284 214 Q 302 200 314 212 T 348 208" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Floating Bottom Reading Dock Preview -->
+  <rect x="148" y="233" width="224" height="14" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="260" y="243" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#BAE6FD">1–2 / 46 · 2-Page · Reading Mode ON</text>
+
+  <!-- Right Tool Rail Preview -->
+  <rect x="498" y="158" width="48" height="86" rx="6" fill="#0B1325" stroke="#1E293B" stroke-width="1" />
+  <text x="522" y="173" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#38BDF8">Text</text>
+  <text x="522" y="189" text-anchor="middle" class="mono" font-size="8" fill="#CBD5E1">Cover</text>
+  <text x="522" y="205" text-anchor="middle" class="mono" font-size="8" fill="#FDE047">Mark</text>
+  <text x="522" y="221" text-anchor="middle" class="mono" font-size="8" fill="#FBBF24">Note</text>
+  <text x="522" y="237" text-anchor="middle" class="mono" font-size="8" fill="#34D399">Sign</text>
+
+  <!-- Bottom Tech Stack Pills -->
+  <rect x="24" y="266" width="76" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="62" y="282" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">Tauri v2</text>
+
+  <rect x="108" y="266" width="54" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="135" y="282" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FDBA74">Rust</text>
+
+  <rect x="170" y="266" width="70" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="205" y="282" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#93C5FD">PDF.js</text>
+
+  <rect x="248" y="266" width="76" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <text x="286" y="282" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">AES-256</text>
+
+  <rect x="442" y="266" width="114" height="24" rx="6" fill="#0369A1" fill-opacity="0.45" stroke="#38BDF8" stroke-width="1" />
+  <text x="499" y="282" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#E0F2FE">VIEW REPO →</text>
+</svg>

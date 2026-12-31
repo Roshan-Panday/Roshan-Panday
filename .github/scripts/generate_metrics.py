@@ -556,9 +556,9 @@ def render_featured_repos_svg(data: dict[str, Any]) -> str:
         cards.append(
             f'<rect x="{x}" y="{y}" width="468" height="70" rx="7" fill="#070D1B" stroke="#1E293B" stroke-width="1.1"/>'
             f'<rect x="{x}" y="{y + 10}" width="3.5" height="50" rx="1.8" fill="{accent}"/>'
-            f'<text x="{x + 16}" y="{y + 24}" class="mono" font-size="13" font-weight="700" fill="#EEF9FB">ROM_0{idx + 1} // {html.escape(name)}</text>'
-            f'<circle cx="{x + 332}" cy="{y + 20}" r="4" fill="{html.escape(lang_col)}"/>'
-            f'<text x="{x + 342}" y="{y + 24}" class="mono" font-size="10.5" fill="#CBD5E1">{html.escape(truncate(lang_name, 11))}</text>'
+            f'<text x="{x + 16}" y="{y + 24}" class="mono" font-size="12.5" font-weight="700" fill="#EEF9FB">ROM_0{idx + 1} // {html.escape(truncate(name, 18))}</text>'
+            f'<circle cx="{x + 286}" cy="{y + 20}" r="4" fill="{html.escape(lang_col)}"/>'
+            f'<text x="{x + 296}" y="{y + 24}" class="mono" font-size="10.5" fill="#CBD5E1">{html.escape(truncate(lang_name, 11))}</text>'
             f'<text x="{x + 454}" y="{y + 24}" text-anchor="end" class="mono" font-size="10.5" fill="#FBBF24">★ {stars} · ⑂ {forks}</text>'
             f'<text x="{x + 16}" y="{y + 49}" class="sans" font-size="11.5" fill="#94A3B8">{html.escape(truncate(desc, 64))}</text>'
         )

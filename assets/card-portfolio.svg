@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 148" width="100%" role="img" aria-label="Personal Portfolio Studio">
+  <defs>
+    <linearGradient id="portBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14" />
+      <stop offset="100%" stop-color="#0A1B2A" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="577" height="145" rx="12" fill="url(#portBg)" stroke="#40C1C8" stroke-opacity="0.65" stroke-width="1.4" />
+  <rect x="2" y="18" width="4" height="112" rx="2" fill="#40C1C8" />
+  <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#67E8F9">ROM_04 // INTERACTIVE WEB STUDIO</text>
+  <rect x="446" y="18" width="114" height="20" rx="5" fill="#083344" stroke="#40C1C8" stroke-width="1" />
+  <text x="503" y="32" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#CFFAFE">LIVE SITE ↗</text>
+
+  <text x="22" y="64" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Personal Portfolio Studio</text>
+  <text x="22" y="88" class="sans" font-size="12" fill="#94A3B8">Retro-modern developer studio featuring 4 live themes,</text>
+  <text x="22" y="105" class="sans" font-size="12" fill="#94A3B8">43 Playground widgets, Studio Vault &amp; interactive shaders.</text>
+
+  <rect x="22" y="116" width="60" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="52" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#67E8F9">React</text>
+  <rect x="90" y="116" width="54" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="117" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#A5B4FC">Vite</text>
+  <rect x="152" y="116" width="56" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="180" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#86EFAC">GSAP</text>
+  <rect x="216" y="116" width="76" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="254" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FDE047">Three.js</text>
+</svg>

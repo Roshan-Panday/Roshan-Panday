@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 148" width="100%" role="img" aria-label="Local AI &amp; Automation Experiments">
+  <defs>
+    <linearGradient id="labBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14" />
+      <stop offset="100%" stop-color="#091D1A" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="577" height="145" rx="12" fill="url(#labBg)" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.4" />
+  <rect x="2" y="18" width="4" height="112" rx="2" fill="#34D399" />
+  <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#6EE7B7">EXP_06 // R&amp;D &amp; CLIENT BUILDS</text>
+  <rect x="446" y="18" width="114" height="20" rx="5" fill="#064E3B" stroke="#34D399" stroke-width="1" />
+  <text x="503" y="32" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#A7F3D0">ACTIVE R&amp;D</text>
+
+  <text x="22" y="64" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">AI Agents, MCP &amp; Client Stack</text>
+  <text x="22" y="88" class="sans" font-size="12" fill="#94A3B8">n8n automations, custom MCP servers, Antigravity workflows,</text>
+  <text x="22" y="105" class="sans" font-size="12" fill="#94A3B8">Bhandari Adventure PHP/MySQL site &amp; scrcpy broadcast rigs.</text>
+
+  <rect x="22" y="116" width="52" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="48" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FCA5A5">n8n</text>
+  <rect x="82" y="116" width="90" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="127" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C4B5FD">MCP Servers</text>
+  <rect x="180" y="116" width="84" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="222" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#93C5FD">PHP / MySQL</text>
+  <rect x="272" y="116" width="76" height="20" rx="5" fill="#0F172A" stroke="#334155" />
+  <text x="310" y="130" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">FFmpeg</text>
+</svg>
